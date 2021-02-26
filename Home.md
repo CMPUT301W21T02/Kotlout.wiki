@@ -5,11 +5,11 @@ Welcome to the Kotlout wiki!
 | Name  | CCID |
 | ------------- | ------------- |
 | Dillon Allan | dallan |
+| Anmol Dhaliwal | asd1 |
+| Amir Hansen | ahansen1 |
 | Michael Kwok | mkwok1 |
 | Jehanzeb Mirza | jehanzeb |
 | Tharidu Witharana | tharidu |
-| Amir Hansen | ahansen1 |
-| Anmol Dhaliwal | asd1 |
 
 ## Meeting Minutes
   - [[25-Feb-2020|Meeting 2021 02 25]]
