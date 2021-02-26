@@ -1,4 +1,13 @@
 Welcome to the Kotlout wiki!
 
-### Team Meetings
-[Meeting-2021-02-25](https://github.com/CMPUT301W21T02/Kotlout/wiki/Meeting-2021-02-25)
+## Members
+
+dallan dlallan
+mkwok1 n30phyte
+jehanzeb AssortedFantasy
+tharidu PimpinPenguin
+ahansen1 Mia2b
+asd1 AnmolDhaliwal00
+
+## Meeting Minutes
+  - [[25-Feb-2020|Meeting 2021 02 25]]
