@@ -9,4 +9,4 @@
 [[/images/Part2/Storyboard_skel.png]]
 
 ### Demo
-[[/images/Part2/Demo.mp4]]
+[[Click Here to view Demo|/images/Part2/Demo.mp4]]
