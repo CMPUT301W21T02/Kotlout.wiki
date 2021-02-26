@@ -18,6 +18,6 @@ Welcome to the Kotlout wiki!
   * Part 1
     * [Team](/CMPUT301W21T02/Kotlout/blob/main/doc/team.txt)
   * Part 2
-    * [UML Diagram](/CMPUT301W21T02/Kotlout/wiki/UML-Diagram)
+    * [UML Diagram](/CMPUT301W21T02/Kotlout/wiki/Part2-UML)
     * [Storyboard](/CMPUT301W21T02/Kotlout/wiki/Part2-Storyboard)
     * [Backlog](/CMPUT301W21T02/Kotlout/wiki/Part2-Backlog)
