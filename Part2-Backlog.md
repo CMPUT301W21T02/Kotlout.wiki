@@ -4,9 +4,10 @@
   * Deliberation of the story points and risk levels can be found in the Google Chat room.
 
 ## Experiment
-* test
+* Kanban Board
+[[/images/Part2/Backlog/Kanban_Board.png]]
 * US_01.01.01
-  * [[/images/Part2/Backlog/US_01.01.01.png]]
+[[/images/Part2/Backlog/US_01.01.01.png]]
 * US_01.02.01
   * [[/images/Part2/Backlog/US_01.02.01.png]]
 * US_01.03.01
