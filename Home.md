@@ -12,7 +12,8 @@ Welcome to the Kotlout wiki!
 | Tharidu Witharana | tharidu |
 
 ## Meeting Minutes
-  - [[25-Feb-2020|Meeting 2021 02 25]]
+  - [[25-Feb-2020|Meeting_Minutes/Meeting-2021-02-25]]
+  - [[25-Feb-2020|Meeting_Minutes/Meeting-2021-03-04]]
 
 ## Project Milestones
   * Part 1
