@@ -26,3 +26,4 @@ Welcome to the Kotlout wiki!
 
 ## Misc
   - Using [Google's Java style guide](https://google.github.io/styleguide/javaguide.html)
+     - [Idea xml](https://github.com/google/styleguide/blob/gh-pages/intellij-java-google-style.xml)
