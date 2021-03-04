@@ -23,3 +23,6 @@ Welcome to the Kotlout wiki!
     * [UML Diagram](/CMPUT301W21T02/Kotlout/wiki/Part2-UML)
     * [Storyboard](/CMPUT301W21T02/Kotlout/wiki/Part2-Storyboard)
     * [Backlog](/CMPUT301W21T02/Kotlout/wiki/Part2-Backlog)
+
+## Misc
+  - Using [Google's Java style guide](https://google.github.io/styleguide/javaguide.html)
