@@ -1,5 +1,7 @@
 Welcome to the Kotlout wiki!
 
+[Project Problem Discription [eClass]](https://eclass.srv.ualberta.ca/mod/page/view.php?id=4829442)
+
 ## Members
 
 | Name  | CCID |
@@ -22,3 +24,7 @@ Welcome to the Kotlout wiki!
     * [UML Diagram](/CMPUT301W21T02/Kotlout/wiki/Part2-UML)
     * [Storyboard](/CMPUT301W21T02/Kotlout/wiki/Part2-Storyboard)
     * [Backlog](/CMPUT301W21T02/Kotlout/wiki/Part2-Backlog)
+
+## Misc
+  - Using [Google's Java style guide](https://google.github.io/styleguide/javaguide.html)
+     - [Idea xml](https://github.com/google/styleguide/blob/gh-pages/intellij-java-google-style.xml)
