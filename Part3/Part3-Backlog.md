@@ -45,7 +45,7 @@
 [[/images/Part2/Backlog/US_01.08.01.png]]
 
 #### US 01.09.01
-[[/images/Part2/Backlog/US_01.09.01.png]]
+[[/images/Part3/Backlog/US_01.09.01.png]]
 
 ### Questions
 #### US 02.01.01
