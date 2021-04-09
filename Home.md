@@ -19,6 +19,7 @@ Welcome to the Kotlout wiki!
   - [11-Mar-2021](/CMPUT301W21T02/Kotlout/wiki/Meeting-2021-03-11)
   - [18-Mar-2021](/CMPUT301W21T02/Kotlout/wiki/Meeting-2021-03-18)
   - [25-Mar-2021](/CMPUT301W21T02/Kotlout/wiki/Meeting-2021-03-25)
+  - [06-Apr-2021](/CMPUT301W21T02/Kotlout/wiki/Meeting-2021-04-06)
 
 ## Project Milestones
   * Part 1
